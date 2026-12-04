@@ -16,10 +16,14 @@
 ## 安装
 
 ```bash
-dsh plugin --profile web add https://github.com/handy-git/dsh-workspace-active-top
+dsh plugin --profile web add dsh-workspace-active-top
 ```
 
-装完即生效，无需配置。
+装完重启 `dsh web`，刷新页面。卸载：
+
+```bash
+dsh plugin --profile web remove dsh-workspace-active-top
+```
 
 ## 说明
 

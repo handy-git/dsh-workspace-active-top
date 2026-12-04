@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
+- 发布到 npm，支持 `dsh plugin --profile web add dsh-workspace-active-top` 安装
 - 图标放大铺满画布，并新增 `assets/icon-180.png`（180×180 PNG，供插件市场使用）
 
 ## 0.1.0
