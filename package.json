@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-active-top",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "发消息时，把当前工作区移到它所在分区（置顶 / 项目）的最前面。Moves the active workspace to the top of its own sidebar section when a message is sent.",
   "type": "module",
   "main": "lib/index.js",

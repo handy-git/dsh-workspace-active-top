@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- 无功能变更；发布新版本以验证 npm 可信发布（Trusted Publishing）配置
+
 ## 0.1.1
 
 - 发布到 npm，支持 `dsh plugin --profile web add dsh-workspace-active-top` 安装
