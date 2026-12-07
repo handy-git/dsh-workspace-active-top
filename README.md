@@ -1,6 +1,6 @@
 # dsh-workspace-active-top
 
-[![npm downloads](https://img.shields.io/npm/dm/dsh-workspace-active-top?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/dsh-workspace-active-top)
+[![npm 下载量](https://img.shields.io/npm/dt/dsh-workspace-active-top?style=flat&label=npm%20%E4%B8%8B%E8%BD%BD%E9%87%8F&labelColor=%23555&color=%23e05d44)](https://www.npmjs.com/package/dsh-workspace-active-top)
 
 发消息时，当前工作区自动排到侧边栏分区的最前面。
 
